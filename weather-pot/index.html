@@ -1,0 +1,8 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>창가일지 · 현실 날씨 화분</title><link rel="stylesheet" href="./style.css">
+<header><b>❧ 창가일지</b><label>화분 위치 <select id="city"><option>전주</option><option>서울</option><option>홍천</option><option>부산</option><option>제주</option></select></label></header>
+<main><div class="heading"><div><small>WINDOW GARDEN</small><h1>현실 날씨 화분</h1></div><i>Ocimum basilicum</i></div>
+<div class="grid"><section class="scene" aria-label="창가의 바질 화분"><div class="pane"></div><span class="plate">BASIL <i>바질</i></span><div class="plant" aria-hidden="true"><div class="stem"><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="pot"></div></div><div class="sill"></div></section>
+<section class="panel"><small>PLANT RECORD</small><h2 id="stage">어린 바질</h2><p id="tip"></p><div id="meters"></div><button id="water">물 주기</button><p id="care"></p></section></div>
+<div class="lower"><section><small>LOCAL WEATHER</small><h2>창밖 날씨</h2><p id="forecast" role="status"></p><button id="sync">날씨 갱신</button></section><section><small>GARDEN NOTES</small><h2>관찰 일지</h2><ol id="notes"></ol></section></div>
+<footer>도시별 화분은 이 브라우저에 저장됩니다. · 날씨 자료 <a href="https://open-meteo.com/">Open-Meteo</a></footer><p id="error" role="alert"></p></main>
+<script type="module" src="./app.mjs"></script></html>
